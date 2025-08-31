@@ -1,20 +1,23 @@
-# Realtime Chat Application
+Real-Time Chat Application
 
-### [Live Site](https://realtime-chat-application.netlify.com)
+A full-stack real-time chat application built with React, Node.js, Express, and Socket.io. Users can join different rooms and chat in real-time with live notifications when someone joins or leaves the room.
 
-### [🌟 Become a top 1% Next.js developer in only one course](https://jsmastery.pro/next15)
-### [🚀 Land your dream programming job in 6 months](https://jsmastery.pro/masterclass)
+This project is deployed using Railway (backend) and Netlify (frontend).
 
-![Chat Application](https://i.ytimg.com/vi/ZwFA3YMfkoc/maxresdefault.jpg)
+Features
 
-## Introduction
-This is a code repository for the corresponding video tutorial. 
+Join multiple chat rooms with a username.
 
-In this video, we will create a full Realtime Chat Application. We're going to use  React on the front end, with NodeJS + Socket.io web socket library on the back end. 
+Real-time messaging using Socket.io.
 
-By the end of this video, you will have a strong understanding of how to send and receive messages using web sockets and Socket.io to make any real-time application.
+Live notifications when users join or leave the room.
 
-## Launch your development career with project-based coaching - https://www.jsmastery.pro
+Display the list of users currently in the room.
 
-Setup:
-- run ```npm i && npm start``` for both client and server side to start the development server
+Fully responsive React frontend.
+
+Backend built with Node.js and Express.
+
+Cross-origin support using CORS.
+
+Ready for deployment on Netlify + Railway.
